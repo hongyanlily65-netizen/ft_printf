@@ -1,14 +1,3 @@
-# **************************************************************************** #
-#                                                                              #
-#                                                         :::      ::::::::    #
-#    README.md                                          :+:      :+:    :+:    #
-#                                                     +:+ +:+         +:+      #
-#    By: hohu <marvin@42.fr>                        +#+  +:+       +#+         #
-#                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2026/02/04 11:46:21 by hohu              #+#    #+#              #
-#    Updated: 2026/02/04 11:53:56 by hohu             ###   ########.fr        #
-#                                                                              #
-# **************************************************************************** #
 
 *Este proyecto ha sido creado como parte del currículo de 42 por hohu.*
 
@@ -23,8 +12,6 @@ El objetivo es comprender en profundidad:
 - La organización de código en una librería estática (`libftprintf.a`)
 
 El resultado es una librería que puede enlazarse en otros proyectos para imprimir texto formateado.
-## Instrucciones
-
 ### 1) Compilación
 En la raíz del repositorio:
 
